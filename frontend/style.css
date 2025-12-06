@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #18215b;
+  color: #e0e0e0;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+
+.maindev {
+  width: 100%;
+  max-width: 500px;
+}
+
+.vault-title {
+  display: flex;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #00ff41;
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+  letter-spacing: 1px;
+}
+
+.card {
+  background: linear-gradient(135deg, #1d2870 0%, rgba(15, 23, 42, 0.95) 100%);
+  border: 2px solid #00ff41;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.15), inset 0 0 20px rgba(0, 255, 65, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.card-heading {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #00ff41;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.identity-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #00ff41;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1.5px solid #00ff41;
+  border-radius: 6px;
+  color: #e0e0e0;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  transition: all .3s ease;
+}
+
+.form-group input::placeholder {
+  color: rgba(224, 224, 224, 0.4);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  background-color: rgba(0, 255, 65, 0.05);
+  border-color: #00ff41;
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.2);
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
+.form-group select option {
+  background-color: #1b1f3d;
+  color: #e0e0e0;
+}
+
+.submit-btn {
+  padding: 0.9rem 2rem;
+  background-color: hsl(135, 75%, 54%);
+  color: #0a0e27;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.3);
+  margin-top: 0.5rem;
+}
+
+.submit-btn:hover {
+  background-color: #00ff41;
+  box-shadow: 0 0 25px rgba(0, 255, 65, 0.5), inset 0 0 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.qr-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(0, 255, 65, 0.2);
+}
+
+.qr-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.qr-placeholder-box {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, rgba(0, 255, 65, 0.1) 0%, rgba(0, 255, 65, 0.05) 100%);
+  border: 2px dashed #00ff41;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-placeholder p {
+  font-size: 0.9rem;
+  color: rgba(224, 224, 224, 0.6);
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .vault-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .card-heading {
+    font-size: 1.4rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .identity-form {
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group input,
+  .form-group select {
+    padding: 0.65rem;
+    font-size: 0.9rem;
+  }
+
+  .submit-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .qr-placeholder-box {
+    width: 150px;
+    height: 150px;
+  }
+}

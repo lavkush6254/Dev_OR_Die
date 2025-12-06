@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranger QR Verification</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ranger QR Verification</h1>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Scan QR to Verify Identity</h2>
+                
+                <div class="camera-preview">
+                    <div class="camera-placeholder">Camera Preview</div>
+                </div>
+
+                <p class="instruction-text">Point the camera at the Ranger's QR code to verify access.</p>
+
+                <div class="status-area">
+                    <p id="status-message" class="status-message">Waiting for scan…</p>
+                </div>
+
+                <button class="btn-back" onclick="goBack()">Back to Create Identity</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="verify.js"></script>
+</body>
+</html>
